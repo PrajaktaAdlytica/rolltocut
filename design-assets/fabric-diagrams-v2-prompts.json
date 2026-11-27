@@ -1,0 +1,20 @@
+{
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "name": "fabric-intelligence-stack",
+      "prompt": "Use case: stylized-concept. Asset type: premium apparel software explanatory cutout. Create an original exploded stack of FIVE wide rectangular floating textile and paper layers in gentle isometric view, clear air gaps between layers, tallish 4:5 canvas. Bottom layer a thick real sage woven cloth rectangle with soft frayed selvedge; above it a cream measurement sheet with fine technical tick marks but NO numbers; above a blush translucent pattern paper sheet with subtle garment panel contours; above a powder blue translucent placement sheet; upper layer ivory paper garment pattern pieces arranged across thin cream cloth. Same precise luxurious tactile fabric art direction as high-end apparel editorial product photography. Matte materials, fine weave, creamy warm ivory and muted sage/blush/powder blue, restrained burnt orange small thread detail. Entire object centered fully in frame, generous breathing room, clean alpha around every layer and in all air gaps. TRUE ALPHA transparent background, no floor, no backdrop, no rectangular shadow. No words, numbers, letters, logos, interface, cards, icons, people or title. For a large 650x650 explanatory website visual.",
+      "transparent_background": true
+    },
+    {
+      "name": "cutting-room-island",
+      "prompt": "Use case: stylized-concept. Asset type: premium apparel software illustrated cutout. Create one original detailed luxury miniature apparel cutting worktable on a low irregular sage woven textile island base, in gentle isometric three-quarter view. A long cream fabric covered cutting table with separated ivory shirt pattern pieces, a rolled sage fabric to one side, tiny brass measuring ruler and refined scissors, one adjustable task lamp, beautifully stacked muted blush, powder-blue and sage fabric rolls, and one elegant cream linen dressform behind the table. Tactile natural textile realism and sophisticated editorial art direction, not plastic, not Lego, not cartoon. Soft studio daylight, warm ivory, muted sage, powder blue, blush and subtle brass, fine cloth weave. Entire island fully visible centered on wide 4:3 canvas, clean alpha silhouette, TRUE ALPHA transparent background and transparent gaps; no floor outside the base, no backdrop. No people, no letters, numbers, labels, words, UI, logos, icons or title.",
+      "transparent_background": true
+    },
+    {
+      "name": "fabric-panorama",
+      "prompt": "Use case: product-mockup. Asset type: premium apparel website panoramic footer cutout. Create one original panoramic luxurious editorial still life, seven large tactile natural fabric rolls in warm cream, muted sage, blush and powder blue. A mixture of upright and horizontal rolls arranged in a beautiful long low line across a cutting-table edge. Small ivory pattern paper drapes between rolls and one small burnt-orange spool sits at one end. Natural linen and cotton weave, soft believable lighting and close material shadows, elegant high-end textile atelier photography. Composition very wide 3:1 canvas, objects fill lower seventy percent, all rolls and their entire silhouettes visible, minimal transparent margins. TRUE ALPHA transparent background around and between objects, no wall, no scenery, no people, no rectangular floor/backdrop. No words, letters, numbers, labels, logos, UI or buttons.",
+      "transparent_background": true
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "label": "DEMO · SIMULATED DATA",
+  "fictional": true,
+  "case_id": "RTC-001",
+  "record_version": "v1",
+  "organization": "Selvage North Apparel — fictional",
+  "module": "Fabric Use Comparison",
+  "source_references": [
+    {
+      "id": "DEMO-PAT-41",
+      "date": "2026-11-18",
+      "version": "v3",
+      "type": "synthetic approved pattern fixture",
+      "detail": "Invented pattern family FT-12; approval exists only in the fictional case narrative."
+    },
+    {
+      "id": "DEMO-ORD-104",
+      "date": "2026-11-20",
+      "version": "v2",
+      "type": "synthetic revised order",
+      "detail": "120 garments. Previous S30/M40/L30/XL20; revised S20/M30/L40/XL30 after allocation."
+    },
+    {
+      "id": "DEMO-ROLL-17",
+      "date": "2026-11-21",
+      "version": "v1",
+      "type": "synthetic roll measurement",
+      "detail": "Roll A labeled 150 cm; measured usable width 147 cm; available length 80 m."
+    },
+    {
+      "id": "DEMO-ROLL-18",
+      "date": "2026-11-21",
+      "version": "v1",
+      "type": "synthetic roll measurement",
+      "detail": "Roll B labeled 150 cm; measured usable width 142 cm; available length 80 m; allocated to order."
+    },
+    {
+      "id": "DEMO-RULE-09",
+      "date": "2026-11-19",
+      "version": "v2",
+      "type": "synthetic placement constraints",
+      "detail": "Fixed grain direction; no rotation beyond allowed orientation; no repeat matching for case RTC-001."
+    },
+    {
+      "id": "DEMO-CUT-08",
+      "date": "2026-11-17",
+      "version": "v1",
+      "type": "synthetic prior-cut record",
+      "detail": "Used to illustrate historical input lineage only; no real model training or validated prediction."
+    }
+  ],
+  "order": {
+    "id": "DEMO-ORD-104",
+    "version": "v2",
+    "total_garments": 120,
+    "previous_size_mix": {
+      "S": 30,
+      "M": 40,
+      "L": 30,
+      "XL": 20
+    },
+    "revised_size_mix": {
+      "S": 20,
+      "M": 30,
+      "L": 40,
+      "XL": 30
+    }
+  },
+  "rolls": [
+    {
+      "id": "A",
+      "labeled_width_cm": 150,
+      "measured_usable_width_cm": 147,
+      "available_length_m": 80
+    },
+    {
+      "id": "B",
+      "labeled_width_cm": 150,
+      "measured_usable_width_cm": 142,
+      "available_length_m": 80,
+      "allocated": true
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "M146",
+      "marker_width_cm": 146,
+      "marker_length_m": 3.2,
+      "garments_per_marker": 12,
+      "size_mix_per_marker": {
+        "S": 2,
+        "M": 3,
+        "L": 4,
+        "XL": 3
+      },
+      "plies": 10,
+      "nominal_marker_length_total_m": 32,
+      "fits_allocated_roll_width": false,
+      "reason": "146 cm exceeds allocated roll B usable width of 142 cm."
+    },
+    {
+      "id": "M141",
+      "marker_width_cm": 141,
+      "marker_length_m": 3.4,
+      "garments_per_marker": 12,
+      "size_mix_per_marker": {
+        "S": 2,
+        "M": 3,
+        "L": 4,
+        "XL": 3
+      },
+      "plies": 10,
+      "nominal_marker_length_total_m": 34,
+      "fits_allocated_roll_width": true,
+      "reason": "141 cm is within the synthetic 142 cm usable-width constraint; other constraints are fixture assumptions."
+    }
+  ],
+  "constraints": {
+    "grain_direction": "fixed in fictional fixture",
+    "repeat_matching": "not required in RTC-001 fixture",
+    "shade": "assumed compatible in fictional fixture",
+    "production_verification": "not performed"
+  },
+  "assumptions": [
+    "Same revised size mix for both alternatives",
+    "Nominal marker-length totals exclude allowances and actual consumption",
+    "Pattern arrangements and offcut shapes are illustrative fixtures, not computed nests"
+  ],
+  "calculation_status": "Precalculated synthetic fixture. Width checks and length arithmetic only; no certified nesting or manufacturing feasibility.",
+  "consumption_scope": "Nominal marker-length totals exclude end allowances, defects, spreading losses and actual cut consumption. Not a savings claim.",
+  "proposed_finding": "Review candidate M141 for allocated roll B; baseline M146 exceeds usable width. Planner must verify all production constraints.",
+  "unresolved_gap": "Actual cutting consumption is not available; yield and real savings remain unvalidated.",
+  "assigned_reviewer": {
+    "role": "Authorized marker planner",
+    "display_name": "Demo Planner 01"
+  },
+  "reviewed_decision": {
+    "state": "approved_example",
+    "selected_alternative": "M141",
+    "at": "2026-11-22T10:30:00+05:30",
+    "reason": "Fictional reviewer accepts the candidate for this synthetic example only."
+  },
+  "decision_history": [
+    {
+      "at": "2026-11-22T10:30:00+05:30",
+      "event": "approved_example",
+      "actor": "Demo Planner 01",
+      "record_version": "v1"
+    }
+  ],
+  "export_status": "example_export",
+  "exported_at": "2026-11-22T10:31:00+05:30",
+  "equipment_control": false,
+  "production_instruction": false,
+  "data_permission_status": "synthetic_only",
+  "disclaimer": "DEMO · SIMULATED DATA. This is a static example export, not an actual approval, production marker or equipment instruction."
+}

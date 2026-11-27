@@ -1,0 +1,13 @@
+{
+  "tool": "built-in image_gen",
+  "edit_target": "unmade-shirt-cutout.png",
+  "base_prompt": "Use case: precise-object-edit / background-extraction. Edit target is the original transparent deconstructed shirt image. Preserve source full canvas 1301 x 1209, source scale, positions, perspective, weave, colors, grain arrows and lighting. Do not recenter, crop or enlarge retained pieces. Everything removed true alpha transparency; no background, floor, external shadows, new objects, text, cards or UI.",
+  "layers": {
+    "shirt-collar": "Only upper collar ring and two small upper horizontal neck strips.",
+    "shirt-body": "Only central torso/front/back, button placket, shoulder straps and lower tabs.",
+    "shirt-sleeve-left": "Only viewer-left outer sleeve and detached cuff.",
+    "shirt-sleeve-right": "Only viewer-right outer sleeve and detached cuff."
+  },
+  "qa": "garment-layer-alignment-check.jpg",
+  "notes": "1301x1209 registration maintained visually; viewer-left export is 1300x1209 (one pixel narrower). Separate edits introduce subtle weave/edge differences versus original but composite remains visually aligned."
+}

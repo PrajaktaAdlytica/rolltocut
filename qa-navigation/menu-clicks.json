@@ -1,0 +1,22 @@
+[
+  {
+    "target": "roll-profile",
+    "url": "http://localhost:5173/products/roll-profile",
+    "closed": "false"
+  },
+  {
+    "target": "marker-planning",
+    "url": "http://localhost:5173/products/marker-planning",
+    "closed": "false"
+  },
+  {
+    "target": "fabric-use-comparison",
+    "url": "http://localhost:5173/products/fabric-use-comparison",
+    "closed": "false"
+  },
+  {
+    "target": "yield-review",
+    "url": "http://localhost:5173/products/yield-review",
+    "closed": "false"
+  }
+]

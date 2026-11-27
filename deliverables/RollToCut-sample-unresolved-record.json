@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "label": "DEMO · SIMULATED DATA",
+  "fictional": true,
+  "case_id": "RTC-002",
+  "record_version": "v1",
+  "organization": "Weft Harbor Works — fictional",
+  "module": "Fabric Use Comparison",
+  "source_references": [
+    {
+      "id": "DEMO-ORD-205",
+      "date": "2026-11-23",
+      "version": "v1",
+      "type": "synthetic incomplete intake",
+      "detail": "Shade and placement evidence intentionally absent."
+    }
+  ],
+  "order": {
+    "id": "DEMO-ORD-205",
+    "version": "v1",
+    "total_garments": null
+  },
+  "rolls": [],
+  "alternatives": [],
+  "constraints": {
+    "grain_direction": null,
+    "repeat_matching": null,
+    "shade": null,
+    "production_verification": "not performed"
+  },
+  "assumptions": [],
+  "calculation_status": "Blocked — insufficient evidence; no layout or material-use result calculated.",
+  "consumption_scope": "Nominal marker-length totals exclude end allowances, defects, spreading losses and actual cut consumption. Not a savings claim.",
+  "proposed_finding": null,
+  "unresolved_gap": "Approved shade map and repeat/placement-rule evidence are missing. No feasible layout or material-use estimate is asserted.",
+  "assigned_reviewer": {
+    "role": "Cutting production supervisor",
+    "display_name": "Demo Supervisor 02"
+  },
+  "reviewed_decision": {
+    "state": "open",
+    "selected_alternative": null,
+    "at": null,
+    "reason": "Awaiting evidence"
+  },
+  "decision_history": [],
+  "export_status": "unresolved_example_export",
+  "exported_at": "2026-11-24T09:00:00+05:30",
+  "equipment_control": false,
+  "production_instruction": false,
+  "data_permission_status": "synthetic_only",
+  "disclaimer": "DEMO · SIMULATED DATA. This is a static example export, not an actual approval, production marker or equipment instruction."
+}

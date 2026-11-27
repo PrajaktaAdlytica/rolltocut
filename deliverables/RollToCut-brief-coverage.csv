@@ -1,0 +1,61 @@
+Requirement,Planned website destination,Retained detail,Status
+Buyer / pain,Home problem; Use cases; module pages,"Director, size mix, pattern direction, usable width and matching rules; paper efficiency vs actual-roll fit.",Specified — not implemented
+Existing market tools,Sources; Methodology; Integration scope,"Lectra, Gerber AccuPlan; distinguish planning, nesting and allocation; official citations.",Specified — not implemented
+Adjacent competitors / substitutes,Sources research notes; pilot baseline,"Nesting software, inventory and manual width checks; what resolves today and what needs manual follow-up.",Specified — not implemented
+Acquisition,Sources research notes; acquisition handoff,Apparel networks and pattern-system partners; demonstrate changed marker on narrower roll.,Specified — not implemented
+Four sellable offers,Products menu; Home suite; four product pages; Pricing,All four exact names; Fabric Use Comparison leads paid evaluation.,Specified — not implemented
+Demo / site cue,Case RTC-001; Home evidence chapter,Revised size mix after allocation; equal labeled widths/different usable widths; comparison and planner action.,Specified — not implemented
+Demand test / commitment,Pilot,"Fund one product-family review; approved patterns, actual roll measurements, cut-consumption records.",Specified — not implemented
+Expansion hypothesis,Sources research notes; Integration scope; Yield Review,Pattern/cutting integrators; retained process constraints and actual outcomes; repeat styles.,Specified — not implemented
+Data barrier,Methodology; Sources; Pilot scorecard,Strong installed CAD tools; validate incremental value using factory’s own approved patterns and observed yield.,Specified — not implemented
+Physical / decision authority,Trust; all demo headers; review confirmation; exports,Planner approves real marker/instructions; synthetic read-only preview; no equipment control.,Specified — not implemented
+Commercial barrier,Pilot; Pricing; simulated account,"Identify signatory, scope owner and renewal decision owner.",Specified — not implemented
+Evidence / gap,Sources; Methodology,Market references document existing tools; proposed workflow still needs buyer-baseline comparison.,Specified — not implemented
+Research limits,Home concept label; Sources; Terms; all product pricing sections,"Commercial fit, integration, accuracy, pricing and commitments remain hypotheses. Fictional public records and proposed offers.",Specified — not implemented
+Sources / Lectra AccuPlan,Sources; footer; methodology references,"Direct official references, not borrowed vendor marketing assets.",Specified — not implemented
+Tagline,Home H1; Variant A; offer page,Choose cutting layouts that fit the fabric rolls actually available.,Specified — not implemented
+Basic info / brand / sector,Company; source-history note,"Current RollToCut, apparel manufacturing; preserve legacy MarkerWeft detail explicitly as history.",Specified — not implemented
+Proposed domain / date / trademark,Sources historical research note; launch handoff,Brief reports markerweft.com had no registry record on 24 Nov 2026; not reverified here and not a current availability claim. Trademark clearance pending. Recheck Verisign RDAP before domain action; RollToCut domain not selected.,Specified — not implemented
+Original portfolio distinction / references,Company research-stage note; Sources appendix,Scrapra diagnoses waste after production; RollToCut/legacy MarkerWeft proposes positioning before cutting. Preserve B36 · Scrapra reference.,Specified — not implemented
+Vision,Company; Platform,Arrange pattern pieces on available rolls and compare fabric use before commitment.,Specified — not implemented
+Mission / AI learns width,Platform; Methodology; Roll Profile,Past cuts → estimated usable width → constraint-aware arrangements → inspect estimates/assumptions → planner review.,Specified — not implemented
+Problem / short runs,Home problem; Use cases,"Start with short runs affected by usable widths, order mix and approved placement.",Specified — not implemented
+Solutions / suite scope,Platform; all module pages,"Intake, evidence comparison, review and handoff with four exact modules.",Specified — not implemented
+Target customer / roles,Home; Platform; Pilot; simulated account,"First contracting buyer, planners/technicians, supervisor; data/integration/reviewer owners.",Specified — not implemented
+Deployment and permissions,Integration scope; Pilot; Trust,"Pattern files, inventory, factory cutting and fabric-handling rules; access not assumed.",Specified — not implemented
+Core product and pricing,Pricing; Pilot,"Annual $30k hypothesis, factory/lines/throughput basis; separate scoped quotes and pilot price test.",Specified — not implemented
+Product detail / changed size run,Case RTC-001; comparison page,"Changed quantities, layout, material use and offcut visualization with fixture caveats.",Specified — not implemented
+Evidence record fields,Workbench; schema; exports,"Source reference/date/version, proposed finding, gap, assigned reviewer, reviewed decision, export status.",Specified — not implemented
+Website/app experience,Home; four product pages; Demo; Pilot,"Speak to director; distinct product pages, connected workflow, separate fictional and paid entry points.",Specified — not implemented
+LinkedIn go-to-market,Sources research notes; acquisition handoff,Fictional decision teardown and invite workflow owner to compare past case.,Specified — not implemented
+Million-dollar product hypothesis,Sources research notes; commercial handoff,"Recurring cases/programs/sites; $30k × about34; test price, reachable buyers, renewal and implementation first.",Specified — not implemented
+Initial MVP scope,Demo/cases; two case pages,Isolated read-only Fabric Use Comparison path; ready case + incomplete open case; local decision/export.,Specified — not implemented
+Validation website,Home; suite; methodology; Pilot,"Tagline, interactive evidence preview, four scoped offer cards, AI explanation and budget-owner form/requirements.",Specified — not implemented
+Fake CRM concept,Demo buyer account; separate case workbench,"Named buyer role, data permission, baseline, evaluation scope and next commercial action.",Specified — not implemented
+Validation-first journey,Offer → Demo → Pilot → service process,"Buyer/access confirmation, baseline/signed scope, comparison and buyer result review.",Specified — not implemented
+Product screenshot to produce,Build handoff; actual demo captures,"Competing alternatives, AI evidence, approval/unresolved state; 1440 and390; original UI/source panel/action.",Specified — not implemented
+Fake CRM rules,Queue; account; case; export,"Invented names, IDs, dates and activities; persistent DEMO · SIMULATED DATA; no equipment control.",Specified — not implemented
+Ad / traffic tests,Sources research notes; growth handoff,"Two director messages, qualified meetings, data permission, paid interest; spend and consent separate.",Specified — not implemented
+Validation metric,Methodology; Pilot scorecard,"60 historical orders; estimates, feasible layouts, planner minutes vs approved markers/actuals; reviewer/scoring/adverse outcomes/threshold.",Specified — not implemented
+Build decision,Pilot; Trust; handoff,"Beyond preview only with funded budget owner, authorized representative records and accepted reviewer protocol.",Specified — not implemented
+Notion fields later,Sources execution appendix; growth handoff,"Buyer, operator, integration owner, module, permission, baseline, threshold, quote, signed scope, decision, source links/rights, demo URL, capture verification, next action.",Specified — not implemented
+Builder execution brief,Home concept; Demo; Pilot,"One suggestion, one uncertain item and one reviewer action; scope/prices/access status visible.",Specified — not implemented
+Required deliverables,Sections 06–14 of blueprint; planned build handoff,"Hero/pilot CTA, four cards, synthetic case/sources, schema/export, scorecard, mobile/desktop capture and interest events.",Specified — not implemented
+Required page structure,Home chapters 01–12,Mandatory hero → buyer problem → suite → evidence → staff review → pilot/prerequisites → contact/privacy/sources retained.,Specified — not implemented
+Screenshot requirements,Actual-browser QA gate,Full record and same decision at desktop/mobile; source labels/dates/status/demo label readable.,Specified — not implemented
+Copyright rules,Asset handoff; Sources; Terms,"Original illustrations/UI/copy, cited factual market sources, permitted sample inputs, independent branding.",Specified — not implemented
+Waitlist / analytics,Pilot and Contact; analytics handoff,"Email, role, organization, pilot interest and explicit follow-up; offer/demo/review/pilot/qualified events; no PII/case details.",Specified — not implemented
+Ad guideline,Growth handoff; Sources research note,Exact tagline Variant A; annotated evidence Variant B; measured claims only after permissioned comparison.,Specified — not implemented
+Quality checklist before pushing,QA gate,"Buyer/CTA, four pages, readable sources, unresolved/action states, keyboard/mobile, consistent fixtures, pricing and authority.",Specified — not implemented
+Definition of done,Design-ready and demo-ready gates,Definition and later working end-to-end actions/export marked fictional; do not confuse specification with execution.,Specified — not implemented
+Website screenshot placement,Home/offer case media slot after actual build,Reserve slot; insert true browser screenshot after prototype exists. No fabricated screenshot.,Specified — not implemented
+Research links / offer scopes,Sources; four modules; baseline discovery,Vendor context and proposed scope; compare current buyer workflow.,Specified — not implemented
+Employee handoff / hero thesis,Home; blueprint handoff,Exact buyer/tagline and case-workbench priority.,Specified — not implemented
+Principal screen,Case workbench,"Evidence, responsible role, next action and history inspectable without leaving case.",Specified — not implemented
+Roll Profile detail,Roll Profile page,"Usable width, pattern repeats and shade differences for available rolls.",Specified — not implemented
+Marker Planning detail,Marker Planning page,Garment pieces arranged within roll/cutting constraints.,Specified — not implemented
+Fabric Use Comparison detail,Fabric Use Comparison page,"Changes in sizes, quantities or selected rolls; first pilot.",Specified — not implemented
+Yield Review detail,Yield Review page,Planned use vs approved layouts vs actual post-cut consumption.,Specified — not implemented
+Premium visual/scroll request,Reference study; three territories; homepage and all route specs,"Horizontal and vertical chapters, differentiated backgrounds/visuals, luxury type direction, hover/focus, unique page heroes.",Specified — not implemented
+Branding first and template removal,Brand gate; QA/launch handoff,Logo/identity/favicon/colors/type before high-fidelity build; remove default/third-party artifacts.,Specified — not implemented
+MD precedence / video,Scope and reconciliation gate,Both unavailable; not falsely reconciled or watched. Apply authoritative MD when supplied.,Specified — not implemented
